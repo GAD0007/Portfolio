@@ -26,44 +26,63 @@ const works = [
 ];
 
 const projects = [
+  
   {
     id: 1,
+    name: "https://bites-ashy.vercel.app/",
+    description: "Bites",
+    image: "/Screenshot (894).png",
+  },
+  {
+    id: 2,
+    name: "https://www.fortranotech.com/",
+    description: "FotranoTech",
+    image: "/Screenshot (891).png",
+  },
+  {
+    id: 3,
     name: "https://home-radar-ruby.vercel.app/",
     description: "HomeRadar",
     image: "/homeradar.png",
   },
    {
-    id: 2,
+    id: 4,
     name: "https://www.switchonline.xyz/",
     description: "SwitchOnline",
     image: "/switch.jpg",
   },
   {
-    id: 3,
+    id: 5,
+    name: "https://market-red-six.vercel.app/",
+    description: "MarketEasy",
+    image: "/Screenshot (892).png",
+  },
+  {
+    id: 6,
     name: "https://www.shuttlers.co/products/voucher",
     description: "Shuttlers",
     image: "/Shuttlers.png",
   },
   {
-    id: 4,
+    id: 7,
     name: "https://to-do-app-ten-jade.vercel.app/",
     description: "To-do List",
     image: "/animo2.png",
   },
   {
-    id: 5,
+    id: 8,
     name: "https://usepopcorn-snowy.vercel.app/",
     description: "IMBD clone  (PC and Tablet view only)",
     image: "/animo3.png",
   },
   {
-    id: 6,
+    id: 9,
     name: "https://sneakers-shop-mu.vercel.app/",
     description: "shoepify",
     image: "/animo4.png",
   },
   {
-    id: 7,
+    id: 10,
     name: "https://consultancysite.vercel.app/",
     description: "Redella Landing Page",
     image: "/animo5.png",
@@ -205,14 +224,14 @@ function About() {
   <span className="gray-text"> and seamless web experiences</span>
 </h1>
         <p>
-          With a strong background in frontend development, I have consistently
+          With a strong background in web development, I have consistently
           demonstrated my proficiency in building intuitive user interfaces and
           delivering high-quality web applications.</p>
           
           <p>My track record of successfully collaborating with
           cross-functional teams and my commitment to continuous improvement
           make me a valuable asset to any organization seeking to elevate its
-          frontend development capabilities.
+          web development capabilities.
         </p>
       </div>
     </section>
@@ -349,18 +368,18 @@ function Experience() {
       <div className="peoplesay-box">
         <div className="flexnamebox">
           <div className="boxed-names">
-            <div className="name-rev">Freelance Frontend Engineer</div>
+            <div className="name-rev">Freelance Full-Stack Web Developer</div>
             <div className="pos-rev">Present</div>
           </div>
         </div>
         <ul style={{ lineHeight: "25px" }}>
           <li>
-            Utilized React.js, Next.js, and other modern frameworks to deliver
-            high-performing, scalable front-end solutions.
+            Built and maintained full-stack web applications with React.js,
+            Next.js, Firebase, and other modern web technologies.
           </li>
           <li>
-            Handled full-stack responsibilities when needed, including backend
-            integration using Firebase.
+            Managed both client-side interfaces and backend integrations to
+            deliver reliable, scalable digital products.
           </li>
           <li>
             Optimized website performance and SEO through best practices in
@@ -375,31 +394,61 @@ function Experience() {
       <div className="peoplesay-box">
         <div className="flexnamebox">
           <div className="boxed-names">
-            <div className="name-rev">WordPress Developer for Animo Gifts</div>
-            <div className="pos-rev">December 2024 – April 2025</div>
+            <div className="name-rev">Full-Stack Developer — Fortrano Technologies</div>
+            <div className="pos-rev">Remote · 2026 – Present</div>
           </div>
         </div>
         <ul style={{ lineHeight: "25px" }}>
           <li>
-           Wrote clean, maintainable code using PHP, JavaScript, CSS, and MySQL to build high-performance WordPress sites.
+            Implemented server-side rendering (SSR) with Next.js, enhancing
+            page load speed by 10% and boosting SEO rankings.
           </li>
           <li>
-            Translated UI/UX wireframes and mockups from Figma into functional WordPress components and themes.
+            Collaborated with senior developers to streamline development
+            processes, reducing build time by 25% through effective use of
+            React.js.
           </li>
           <li>
-          Collaborated remotely with cross-functional teams to implement user-friendly interfaces and optimize site usability.
+            Worked closely with the product design team to craft an intuitive
+            UI, resulting in a 20% increase in user engagement.
           </li>
           <li>
-            Integrated essential WordPress plugins and customized them to support advanced theme functionalities.
+            Contributed across the development lifecycle, from implementation
+            and integration to testing and deployment.
           </li>
         </ul>
       </div>
       <div className="peoplesay-box">
         <div className="flexnamebox">
           <div className="boxed-names">
-            <div className="name-rev">Frontend Engineer</div>
-            <div className="pos-rev">Jet and Joe, Remote</div>
-            <div className="pos-rev">January 2022 - August 2022</div>
+            <div className="name-rev">WordPress Developer — Animo Gifts</div>
+            <div className="pos-rev">December 2024 – April 2025</div>
+          </div>
+        </div>
+        <ul style={{ lineHeight: "25px" }}>
+          <li>
+            Wrote clean, maintainable PHP, JavaScript, CSS, and MySQL code for
+            high-performance WordPress sites.
+          </li>
+          <li>
+            Translated Figma wireframes and mockups into functional WordPress
+            components and themes.
+          </li>
+          <li>
+            Collaborated remotely with cross-functional teams to improve site
+            usability and deliver user-friendly interfaces.
+          </li>
+          <li>
+            Integrated and customized WordPress plugins to support advanced
+            theme functionality.
+          </li>
+        </ul>
+      </div>
+      <div className="peoplesay-box">
+        <div className="flexnamebox">
+          <div className="boxed-names">
+            <div className="name-rev">Web Developer — Jet and Joe</div>
+            <div className="pos-rev">Remote · June 2022 – July 2023</div>
           </div>
         </div>
         <ul style={{ lineHeight: "25px" }}>
@@ -412,32 +461,8 @@ function Experience() {
             satisfaction.
           </li>
           <li>
-            Managed full development lifecycle from wireframing and prototyping
-            to deployment and maintenance.
-          </li>
-        </ul>
-      </div>
-      <div className="peoplesay-box">
-        <div className="flexnamebox">
-          <div className="boxed-names">
-            <div className="name-rev">Frontend Engineer</div>
-            <div className="pos-rev">AVH, Remote</div>
-            <div className="pos-rev">June 2023 - September 2023</div>
-          </div>
-        </div>
-        <ul style={{ lineHeight: "25px" }}>
-          <li>
-            Implemented server-side rendering (SSR) with Next.js, enhancing page
-            load speed by 10% and boosting SEO rankings.
-          </li>
-          <li>
-            Collaborated with senior developers to streamline development
-            processes, reducing build time by 25% through effective use of
-            React.js.
-          </li>
-          <li>
-            Worked closely with the product design team to craft an intuitive
-            UI, resulting in a 20% increase in user engagement.
+            Managed the full development lifecycle from wireframing and
+            prototyping to deployment and maintenance.
           </li>
         </ul>
       </div>
